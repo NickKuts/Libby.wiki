@@ -10,4 +10,6 @@ The project vision of Libby was to help users locate books in the campus learnin
 * and some others
 
 
-The project was created for course Software Project 1&2 in 2017-2018.
+The project was created for the course Software Project 1&2 in 2017-2018.
+
+You can see video of one of the final versions and an example case here: https://youtu.be/dYAQzP4Tgtk
